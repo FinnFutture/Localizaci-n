@@ -1,1 +1,2 @@
-# Localizaci-n
+# Localización
+La selección en un proyecto de los diversos emplazamientos factibles de lo que serán las futuras unidades de producción, debe orientarse hacia objetivos parecidos a los vistos precedentemente al considerar el tamaño: por un lado, la obtención de la más alta tasa de rentabilidad de la inversión propia y por el otro, concomitantemente, alcanzar el más bajo costo unitario de forma de lograr el nivel competitivo necesario. 
